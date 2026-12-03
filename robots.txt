@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://angupraveen.com/sitemap.xml
-Host: https://angupraveen.com
+Sitemap: https://angupraveenms.github.io/portfolio/sitemap/sitemap-index.xml
+Host: https://angupraveenms.github.io
