@@ -66,29 +66,29 @@ const Footer = () => (
     <StyledSocialLinks>
       <ul>
         {socialMedia &&
-            socialMedia.map(({ name, url }, i) => (
-              <li key={i}>
-                <a href={url} aria-label={name}>
-                  <Icon name={name} />
-                </a>
-              </li>
-            ))}
+          socialMedia.map(({ name, url }, i) => (
+            <li key={i}>
+              <a href={url} aria-label={name} target="_blank" rel="noreferrer">
+                <Icon name={name} />
+              </a>
+            </li>
+          ))}
       </ul>
     </StyledSocialLinks>
 
     <StyledCredit tabindex="-1">
       <div>
-          Developed by
-        <a href="https://github.com/angu-praveen" target="_blank" rel="noreferrer">
-            Angu Praveen MS
+        Developed by
+        <a href="https://github.com/angupraveenms" target="_blank" rel="noreferrer">
+          Angu Praveen MS
         </a>
       </div>
 
       <div className="github-stats">
         <span>
-            Inspired by
+          Inspired by
           <a href="https://github.com/bchiang7/v4" target="_blank" rel="noreferrer">
-              Brittany Chiang
+            Brittany Chiang
           </a>
         </span>
       </div>

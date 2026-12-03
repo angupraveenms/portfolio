@@ -29,6 +29,10 @@ const StyledText = styled.div`
   p {
     text-align: justify;
     font-size: var(--fz-xl);
+
+    @media (max-width: 768px) {
+      text-align: left;
+    }
   }
 
   ul.skills-list {

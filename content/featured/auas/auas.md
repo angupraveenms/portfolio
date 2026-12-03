@@ -39,7 +39,7 @@ The prototype is structured into five functional layers to support a traceable d
 
 ![System Architecture for Maritime PdM](./flow.png)
 
-<p align="center"><em>Figure 2: Five-layer architecture for the explainable predictive maintenance prototype</em></p>
+<p align="center"><em>Figure 1: Five-layer architecture for the explainable predictive maintenance prototype</em></p>
 
 ### Industry Impact & Value Proposition
 

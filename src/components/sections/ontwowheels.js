@@ -1,6 +1,9 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
+import { StaticImage } from 'gatsby-plugin-image';
 import styled from 'styled-components';
-import { withPrefix } from 'gatsby';
+import { srConfig } from '@config';
+import sr from '@utils/sr';
+import { usePrefersReducedMotion } from '@hooks';
 
 const StyledSection = styled.section`
   max-width: 1000px;
@@ -83,6 +86,10 @@ const StyledPic = styled.div`
       transform: translateY(-5px);
       box-shadow: 0 20px 30px -15px var(--navy-shadow);
       z-index: 2;
+
+      img {
+        filter: none;
+      }
     }
 
     img {
@@ -92,10 +99,6 @@ const StyledPic = styled.div`
       display: block;
       filter: grayscale(100%) contrast(1.1);
       transition: var(--transition);
-
-      &:hover {
-        filter: none;
-      }
     }
   }
 
@@ -104,60 +107,90 @@ const StyledPic = styled.div`
   }
 `;
 
-const OnTwoWheels = () => (
-  <StyledSection id="ontwowheels">
-    <h2 className="numbered-heading">Beyond Engineering</h2>
+const OnTwoWheels = () => {
+  const revealContainer = useRef(null);
+  const prefersReducedMotion = usePrefersReducedMotion();
 
-    <div className="inner">
-      <StyledText>
-        <div>
-          <p>
-            Beyond engineering, I have built and led one of South India’s most active motorcycle
-            touring communities. The work sharpened the leadership skills I use in engineering:
-            planning, stakeholder coordination, risk management, and calm decision-making.
-          </p>
+  useEffect(() => {
+    if (prefersReducedMotion) {
+      return;
+    }
+    sr.reveal(revealContainer.current, srConfig());
+  }, []);
 
-          <h3>Community Leadership (Since 2013)</h3>
+  return (
+    <StyledSection id="ontwowheels" ref={revealContainer}>
+      <h2 className="numbered-heading">Beyond Engineering</h2>
 
-          <p>
-            As <strong>Lead Administrator</strong> for a community of{' '}
-            <strong>3,000+ members</strong>, I coordinated people, plans, and safety across rides
-            and events.
-          </p>
+      <div className="inner">
+        <StyledText>
+          <div>
+            <p>
+              Beyond engineering, I have built and led one of South India’s most active motorcycle
+              touring communities. The work sharpened the leadership skills I use in engineering:
+              planning, stakeholder coordination, risk management, and calm decision-making.
+            </p>
 
-          <ul>
-            <li>Led groups of 30–100+ riders through shared routes and safety briefings.</li>
-            <li>Planned logistics and risk controls for multi-day expeditions.</li>
-            <li>Coordinated events, resolved conflicts, and handled on-road contingencies.</li>
-          </ul>
-        </div>
+            <h3>Community Leadership (Since 2013)</h3>
 
-        <div className="personal-journey">
-          <h3>Personal Journey</h3>
+            <p>
+              As <strong>Lead Administrator</strong> for a community of{' '}
+              <strong>3,000+ members</strong>, I coordinated people, plans, and safety across rides
+              and events.
+            </p>
 
-          <p>
-            Outside of community leadership, I’ve explored most major regions of India on a
-            motorcycle. They strengthened my endurance, adaptability, and ability to navigate
-            unfamiliar and unpredictable environments.
-          </p>
-        </div>
-      </StyledText>
+            <ul>
+              <li>Led groups of 30–100+ riders through shared routes and safety briefings.</li>
+              <li>Planned logistics and risk controls for multi-day expeditions.</li>
+              <li>Coordinated events, resolved conflicts, and handled on-road contingencies.</li>
+            </ul>
+          </div>
 
-      <StyledPic>
-        <div className="img-wrapper">
-          <img src={withPrefix('/biking/group1.jpeg')} alt="Group Expeditions" />
-        </div>
+          <div className="personal-journey">
+            <h3>Personal Journey</h3>
 
-        <div className="img-wrapper">
-          <img src={withPrefix('/biking/group2.jpeg')} alt="Community Events" />
-        </div>
+            <p>
+              Outside of community leadership, I’ve explored most major regions of India on a
+              motorcycle. They strengthened my endurance, adaptability, and ability to navigate
+              unfamiliar and unpredictable environments.
+            </p>
+          </div>
+        </StyledText>
 
-        <div className="img-wrapper">
-          <img src={withPrefix('/biking/solo.jpeg')} alt="Solo Journeys" />
-        </div>
-      </StyledPic>
-    </div>
-  </StyledSection>
-);
+        <StyledPic>
+          <div className="img-wrapper">
+            <StaticImage
+              src="../../images/biking/group1.jpeg"
+              alt="Group Expeditions"
+              width={800}
+              quality={85}
+              formats={['AUTO', 'WEBP', 'AVIF']}
+            />
+          </div>
+
+          <div className="img-wrapper">
+            <StaticImage
+              src="../../images/biking/group2.jpeg"
+              alt="Community Events"
+              width={600}
+              quality={85}
+              formats={['AUTO', 'WEBP', 'AVIF']}
+            />
+          </div>
+
+          <div className="img-wrapper">
+            <StaticImage
+              src="../../images/biking/solo.jpeg"
+              alt="Solo Journeys"
+              width={600}
+              quality={85}
+              formats={['AUTO', 'WEBP', 'AVIF']}
+            />
+          </div>
+        </StyledPic>
+      </div>
+    </StyledSection>
+  );
+};
 
 export default OnTwoWheels;

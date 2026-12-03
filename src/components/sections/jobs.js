@@ -153,6 +153,10 @@ const StyledTabPanel = styled.div`
     text-align: justify;
     font-size: var(--fz-lg);
     line-height: 1.6;
+
+    @media (max-width: 768px) {
+      text-align: left;
+    }
   }
 `;
 

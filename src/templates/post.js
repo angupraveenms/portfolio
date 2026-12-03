@@ -1,6 +1,5 @@
 import React from 'react';
 import { graphql, Link } from 'gatsby';
-import kebabCase from 'lodash/kebabCase';
 import PropTypes from 'prop-types';
 import { Helmet } from 'react-helmet';
 import styled from 'styled-components';
@@ -41,6 +40,10 @@ const StyledPostContent = styled.div`
   line-height: 1.6;
   text-align: justify;
 
+  @media (max-width: 768px) {
+    text-align: left;
+  }
+
   h1,
   h2,
   h3,
@@ -77,6 +80,20 @@ const StyledPostContent = styled.div`
   }
 `;
 
+const formatDate = date => {
+  if (!date) {
+    return '';
+  }
+  const isMonthOnly = /^\d{4}-\d{2}$/.test(date);
+  const parsed = new Date(`${isMonthOnly ? `${date}-01` : date}T00:00:00Z`);
+  return parsed.toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    ...(isMonthOnly ? {} : { day: 'numeric' }),
+    timeZone: 'UTC',
+  });
+};
+
 const PostTemplate = ({ data, location }) => {
   // If data is missing, Gatsby hasn't finished the handshake
   if (!data || !data.markdownRemark) {
@@ -84,7 +101,8 @@ const PostTemplate = ({ data, location }) => {
   }
 
   const { frontmatter, html } = data.markdownRemark;
-  const { title, date, tags } = frontmatter;
+  const { title, date } = frontmatter;
+  const formattedDate = formatDate(date);
 
   return (
     <Layout location={location}>
@@ -97,25 +115,7 @@ const PostTemplate = ({ data, location }) => {
 
         <StyledPostHeader>
           <h1 className="medium-heading">{title}</h1>
-          <p className="subtitle">
-            <time>
-              {new Date(date).toLocaleDateString('en-US', {
-                year: 'numeric',
-                month: 'long',
-                day: 'numeric',
-              })}
-            </time>
-            {tags && tags.length > 0 && (
-              <>
-                <span>&nbsp;&mdash;&nbsp;</span>
-                {tags.map((tag, i) => (
-                  <Link key={i} to={`/pensieve/tags/${kebabCase(tag)}/`} className="tag">
-                    #{tag}
-                  </Link>
-                ))}
-              </>
-            )}
-          </p>
+          <p className="subtitle">{formattedDate && <time>{formattedDate}</time>}</p>
         </StyledPostHeader>
 
         <StyledPostContent dangerouslySetInnerHTML={{ __html: html }} />
@@ -141,7 +141,6 @@ export const pageQuery = graphql`
         description
         date
         slug
-        tags
       }
     }
   }

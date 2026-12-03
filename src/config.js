@@ -3,12 +3,16 @@ module.exports = {
 
   socialMedia: [
     {
-      name: 'Instagram',
-      url: 'https://www.instagram.com/angupraveen',
+      name: 'GitHub',
+      url: 'https://github.com/angupraveenms',
     },
     {
       name: 'Linkedin',
       url: 'https://www.linkedin.com/in/angu-praveen',
+    },
+    {
+      name: 'Instagram',
+      url: 'https://www.instagram.com/angupraveen',
     },
     {
       name: 'WhatsApp',

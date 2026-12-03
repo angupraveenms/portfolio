@@ -5,8 +5,8 @@ module.exports = {
   siteMetadata: {
     title: 'Angu Praveen MS',
     description:
-      'Angu Praveen is a Computational Engineer specializing in FEA, thermal, and CFD simulations, currently pursuing a Professional Doctorate in Explainable AI.',
-    siteUrl: 'https://angupraveen.com', // No trailing slash allowed!
+      'Angu Praveen is a Computational Engineer and PhD researcher at TU Darmstadt specializing in FEA, CFD, simulation automation, and explainable AI.',
+    siteUrl: 'https://angupraveenms.github.io', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@angupraveen',
   },
@@ -17,7 +17,13 @@ module.exports = {
     `gatsby-plugin-sharp`,
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sitemap`,
-    `gatsby-plugin-robots-txt`,
+    {
+      resolve: `gatsby-plugin-robots-txt`,
+      options: {
+        host: 'https://angupraveenms.github.io/portfolio',
+        sitemap: 'https://angupraveenms.github.io/portfolio/sitemap/sitemap-index.xml',
+      },
+    },
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
@@ -42,20 +48,6 @@ module.exports = {
       options: {
         name: 'content',
         path: `${__dirname}/content/`,
-      },
-    },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `posts`,
-        path: `${__dirname}/content/posts`,
-      },
-    },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `projects`,
-        path: `${__dirname}/content/projects`,
       },
     },
     {

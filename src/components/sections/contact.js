@@ -61,8 +61,8 @@ const Contact = () => {
 
       <p>
         I’m open to computational-engineering roles and research collaborations involving simulation
-        automation, digital engineering, and explainable AI. If you have an opportunity, a technical
-        challenge, or a question about my predictive-maintenance research, let’s talk.
+        automation, nonlinear FEM, digital twins, and explainable AI. If you have an opportunity, a
+        technical challenge, or a question about my research, let’s talk.
       </p>
 
       <a className="email-link" href={`mailto:${email}`}>

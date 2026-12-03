@@ -123,6 +123,7 @@ const StyledProject = styled.div`
       padding: 20px 0;
       background-color: transparent;
       box-shadow: none;
+      text-align: left;
     }
   }
 

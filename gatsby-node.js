@@ -1,15 +1,13 @@
 const path = require('path');
-const _ = require('lodash');
 
 exports.createPages = async ({ actions, graphql, reporter }) => {
   const { createPage } = actions;
   const postTemplate = path.resolve(`src/templates/post.js`);
-  const tagTemplate = path.resolve('src/templates/tag.js');
 
   const result = await graphql(`
     {
       postsRemark: allMarkdownRemark(
-        filter: { fileAbsolutePath: { regex: "/content/(posts|featured)/" } }
+        filter: { fileAbsolutePath: { regex: "/content/featured/" } }
         sort: { order: DESC, fields: [frontmatter___date] }
       ) {
         edges {
@@ -18,11 +16,6 @@ exports.createPages = async ({ actions, graphql, reporter }) => {
               slug
             }
           }
-        }
-      }
-      tagsGroup: allMarkdownRemark(limit: 2000) {
-        group(field: frontmatter___tags) {
-          fieldValue
         }
       }
     }
@@ -37,7 +30,6 @@ exports.createPages = async ({ actions, graphql, reporter }) => {
 
   items.forEach(({ node }) => {
     if (node.frontmatter.slug) {
-      //console.log(`🚀 CREATING PAGE FOR: ${node.frontmatter.slug}`);
       createPage({
         path: node.frontmatter.slug,
         component: postTemplate,
@@ -46,17 +38,6 @@ exports.createPages = async ({ actions, graphql, reporter }) => {
         },
       });
     }
-  });
-
-  const tags = result.data.tagsGroup.group;
-  tags.forEach(tag => {
-    createPage({
-      path: `/pensieve/tags/${_.kebabCase(tag.fieldValue)}/`,
-      component: tagTemplate,
-      context: {
-        tag: tag.fieldValue,
-      },
-    });
   });
 };
 

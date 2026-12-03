@@ -47,6 +47,10 @@ const StyledHeroSection = styled.section`
     max-width: 540px;
     text-align: justify;
     text-justify: inter-word;
+
+    @media (max-width: 768px) {
+      text-align: left;
+    }
   }
 
   .email-link {
