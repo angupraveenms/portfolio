@@ -48,7 +48,7 @@ module.exports = {
   ],
 
   colors: {
-    green: '#7585a5',
+    green: '#60a5fa',
     navy: '#101827',
     darkNavy: '#08090b',
   },

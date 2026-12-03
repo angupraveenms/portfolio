@@ -12,8 +12,8 @@ const variables = css`
     --light-slate: #d0d7e4;
     --lightest-slate: #f5f6f8;
     --white: #ffffff;
-    --green: #7585a5;
-    --green-tint: rgba(117, 133, 165, 0.12);
+    --green: #60a5fa;
+    --green-tint: rgba(96, 165, 250, 0.12);
     --pink: #8e9cba;
     --blue: #9aabc9;
 
