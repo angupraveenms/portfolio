@@ -128,7 +128,7 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['ANSYS', 'ABAQUS', 'Python', 'MATLAB', 'SQL / VBA', 'C / C++'];
+  const skills = ['ANSYS', 'ABAQUS', 'MOOSE', 'Python', 'MATLAB', 'C / C++', 'SQL / VBA'];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
@@ -139,7 +139,7 @@ const About = () => {
           <div>
             <p>
               Over the past 4+ years, I’ve delivered simulation-driven product development across
-              semiconductor, automotive, aerospace, and marine industries.
+              the semiconductor, automotive, and aerospace industries.
             </p>
 
             <p>

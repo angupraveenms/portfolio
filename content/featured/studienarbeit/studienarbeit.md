@@ -1,10 +1,10 @@
 ---
-date: '2020-04-01'
+date: '2020-04'
 weight: 2
 title: 'Multi-Fidelity Aerodynamic Shape Optimization of a BWB Aircraft'
 cover: './initial.png'
 slug: '/featured/bwb-optimization'
-description: 'Achieved a 75.95% reduction in total drag with an automated multi-fidelity optimization framework for a long-range BWB aircraft.'
+description: 'Reduced the total drag coefficient by 75.95% with an automated multi-fidelity optimization framework for a long-range BWB aircraft.'
 tech:
   - SU2 (CFD)
   - SUAVE
@@ -14,14 +14,12 @@ tech:
   - Aerodynamics
 ---
 
-# Multi-Fidelity Aerodynamic Shape Optimization of a BWB Aircraft
-
 Designed an **automated multi-fidelity aerodynamic optimization framework** for a Long Range Blended Wing Body (BWB) aircraft.
 
-✔ **75.95% drag reduction**  
+✔ **75.95% lower total drag coefficient** in the shape optimization  
 ✔ **38.96% MTOW reduction**  
 ✔ **35.96% fuel efficiency improvement**  
-✔ **8000 NM mission-level validation**
+✔ **8000 NM mission-level evaluation**
 
 ![Initial BWB Geometry](./initial.png)
 
@@ -84,7 +82,7 @@ The optimized design significantly reduced aerodynamic drag and improved mission
     </thead>
     <tbody>
       <tr style="border-bottom: 1px solid var(--lightest-navy);">
-        <td style="text-align: left; padding: 20px;">Total Drag Coefficient</td>
+        <td style="text-align: left; padding: 20px;">Total Drag Coefficient, shape optimization (0.018629 to 0.004480)</td>
         <td style="text-align: right; padding: 20px; font-family: var(--font-mono); color: var(--green);"><strong>-75.95%</strong></td>
       </tr>
       <tr style="border-bottom: 1px solid var(--lightest-navy);">
@@ -109,9 +107,9 @@ The optimized design significantly reduced aerodynamic drag and improved mission
 
 ---
 
-## Mission-Level Validation
+## Mission-Level Evaluation
 
-The optimized aircraft was evaluated over an **8000 NM mission profile**.
+The optimized aircraft was evaluated in SUAVE over an **8000 NM mission profile**. In this analysis, the total drag coefficient in cruise falls by about two thirds. It differs from the 75.95% above because that value comes from the shape optimization, not from the full mission.
 
 Results showed:
 

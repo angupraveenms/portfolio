@@ -161,7 +161,7 @@ const OnTwoWheels = () => {
           <div className="img-wrapper">
             <StaticImage
               src="../../images/biking/group1.jpeg"
-              alt="Group Expeditions"
+              alt="Row of motorcycles lined up on a group ride"
               width={800}
               quality={85}
               formats={['AUTO', 'WEBP', 'AVIF']}
@@ -171,7 +171,7 @@ const OnTwoWheels = () => {
           <div className="img-wrapper">
             <StaticImage
               src="../../images/biking/group2.jpeg"
-              alt="Community Events"
+              alt="Angu Praveen on a loaded touring motorcycle beside a lake"
               width={600}
               quality={85}
               formats={['AUTO', 'WEBP', 'AVIF']}
@@ -181,7 +181,7 @@ const OnTwoWheels = () => {
           <div className="img-wrapper">
             <StaticImage
               src="../../images/biking/solo.jpeg"
-              alt="Solo Journeys"
+              alt="Map of India and Sri Lanka marked with places visited by motorcycle"
               width={600}
               quality={85}
               formats={['AUTO', 'WEBP', 'AVIF']}

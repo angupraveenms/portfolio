@@ -1,13 +1,13 @@
 ---
 date: '2025-09-01'
-title: 'Independent Research Consultant – Predictive Maintenance & Digital Twin'
-company: 'Amsterdam University of Applied Sciences (External Collaboration)'
+title: 'Independent Research Consultant – Predictive Maintenance & Digital Twin (External Collaboration)'
+company: 'Amsterdam University of Applied Sciences'
 location: 'Amsterdam, NL'
 range: 'September 2025 - June 2026'
 url: 'https://www.amsterdamuas.com/'
 ---
 
-- Developed an explainable Predictive Maintenance prototype and Digital Twin frameworks using legacy shipboard data to improve maintenance planning for marine auxiliary systems.
-- Built interpretable AI models (GAM, EBM) for ship condition monitoring applications.
-- Developed operator dashboards to visualize health indices, anomaly indicators, and Remaining Useful Life (RUL) during vessel field trials.
-- Collaborated with Amsterdam University of Applied Sciences and industry stakeholders on a funded Professional Doctorate proposal.
+- Designed the concept for an explainable predictive maintenance prototype that uses existing shipboard data to improve maintenance planning for marine auxiliary systems.
+- Proposed interpretable AI models (GAM, EBM) for condition monitoring, so that engineers can see why a component is flagged.
+- Specified a five-layer architecture, from data ingestion to an operator dashboard for health indices, anomaly indicators, and Remaining Useful Life (RUL).
+- Co-developed a funded Professional Doctorate proposal with Amsterdam University of Applied Sciences and industry stakeholders, including the plan for later vessel field trials.

@@ -13,12 +13,10 @@ tech:
   - Python
 ---
 
-# Automated FEA Strength Verification of Bolted Joints
-
 Developed a **14-step automated ABAQUS Python workflow** for the verification of safety-critical bolted joints in Electronic Power Steering (EPS) systems.
 
 ✔ **90% reduction** in manual verification time  
-✔ **<0.5% deviation** from physical tests  
+✔ **Within 0.7%** of analytical VDI 2230 calculations  
 ✔ **100% conservative** design validation  
 ✔ Enabled faster design iterations for production systems
 
@@ -65,7 +63,7 @@ The workflow automates a rigorous **14-step engineering pipeline**, ensuring con
 
 The automated workflow was benchmarked against classical **VDI 2230** analytical calculations using a connecting rod test case.
 
-The results demonstrated near-perfect correlation, validating the script’s ability to replace manual calculations for complex parts.
+All three quantities agree within 0.7%, so the script can replace the manual calculation for this type of joint.
 
 <div style="overflow-x: auto; margin: 3em 0;">
   <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.95em;">
@@ -94,7 +92,7 @@ The results demonstrated near-perfect correlation, validating the script’s abi
         <td style="text-align: left; padding: 20px;">Safety margin</td>
         <td style="text-align: center; padding: 20px;">1.43</td>
         <td style="text-align: center; padding: 20px;">1.42</td>
-        <td style="text-align: right; padding: 20px; color: var(--green);"><strong>+0.70%</strong></td>
+        <td style="text-align: right; padding: 20px; color: var(--green);"><strong>-0.70%</strong></td>
       </tr>
     </tbody>
   </table>

@@ -1,10 +1,10 @@
 ---
 date: '2026-05'
 weight: 3
-title: 'Professional Doctorate: Explainable PdM for Marine Systems'
+title: 'Explainable Predictive Maintenance for Marine Systems: Concept and Proposal'
 cover: './flow.png'
 slug: '/featured/maritime-pdm'
-description: 'Developing an explainable PdM prototype that turns legacy maritime IT/OT data into transparent, auditable maintenance insights.'
+description: 'Concept and Professional Doctorate proposal for a predictive maintenance prototype that turns legacy ship data into transparent, auditable maintenance insights.'
 tech:
   - Explainable AI (XAI)
   - Python
@@ -17,19 +17,21 @@ tech:
 
 In the maritime industry, auxiliary systems—specifically diesel generators—are the backbone of operational reliability and safety. However, most vessels operate within legacy Information and Operational Technology (IT/OT) environments where data is abundant but remains "siloed" and underutilized. Current Engine Health Monitoring (EHM) systems are often proprietary to a single OEM, leaving mixed-fleet operators without integrated, transparent analytics.
 
-This Professional Doctorate project at the **Amsterdam University of Applied Sciences (AUAS)** develops an **Explainable Predictive Maintenance (PdM)** prototype. Unlike traditional "black-box" AI, this research integrates explainability metrics directly into the operator's decision workflow, creating verifiable and auditable maintenance insights aligned with emerging maritime certification standards such as the EU AI Act and DNV requirements.
+I designed the concept for an **Explainable Predictive Maintenance (PdM)** prototype and co-developed the Professional Doctorate proposal with the **Amsterdam University of Applied Sciences (AUAS)**. Unlike "black-box" AI, the concept puts explainability metrics directly into the operator's decision workflow. The aim is verifiable, auditable maintenance insights in line with DNV requirements and the EU AI Act.
+
+**Status:** concept and proposal completed. Building the prototype and testing it on partner vessels are later phases of the 48-month plan.
 
 ### The Interpretability Framework
 
-A critical challenge in safety-critical maritime environments is trust. This project builds on established experience in the aviation domain to translate high-stakes predictive modeling into the maritime context. By using interpretable AI techniques, the system reveals _why_ a maintenance action is recommended, rather than just providing a binary alert.
+A critical challenge in safety-critical maritime environments is trust. The concept builds on predictive maintenance research at AUAS in the aviation domain and transfers it to the maritime context. With interpretable AI techniques, the system is designed to show _why_ a maintenance action is recommended, rather than just giving a binary alert.
 
-- **Explainable Boosting Machines (EBM):** These models identify specific contributing factors—such as sustained overload or coolant temperature variance—to fault likelihoods.
-- **Generalized Additive Models (GAM):** Used to capture non-linear degradation patterns while remaining transparent to the human operator.
+- **Explainable Boosting Machines (EBM):** Chosen to identify specific contributing factors—such as sustained overload or coolant temperature variance—to fault likelihoods.
+- **Generalized Additive Models (GAM):** Chosen to capture non-linear degradation patterns while remaining transparent to the human operator.
 - **Legacy Data Optimization:** The workflow is designed to operate on existing shipboard datasets (ECU, SCADA, and Alarm logs) without requiring expensive sensor retrofits.
 
-### System Architecture
+### Proposed System Architecture
 
-The prototype is structured into five functional layers to support a traceable data flow from legacy hardware to the end-user dashboard:
+The prototype is planned with five functional layers to support a traceable data flow from legacy hardware to the end-user dashboard:
 
 1.  **Data Ingestion:** Python-based connectors (SQLAlchemy, pandas) extract data from Alarm Monitoring Systems (AMS) and Engine Control Units (ECU).
 2.  **Preprocessing:** Automated data cleaning and time-alignment to aggregate fragmented logs into engineering parameters.
@@ -39,11 +41,11 @@ The prototype is structured into five functional layers to support a traceable d
 
 ![System Architecture for Maritime PdM](./flow.png)
 
-<p align="center"><em>Figure 1: Five-layer architecture for the explainable predictive maintenance prototype</em></p>
+<p align="center"><em>Figure 1: Proposed five-layer architecture for the explainable predictive maintenance prototype</em></p>
 
 ### Industry Impact & Value Proposition
 
-This research provides a validated roadmap for scalable digital transformation across mixed-OEM maritime fleets.
+The proposal sets out a phased roadmap for digital transformation across mixed-OEM maritime fleets. These are the benefits it targets.
 
 <div style="overflow-x: auto; margin: 3em 0;">
   <table style="width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.95em;">
@@ -78,7 +80,7 @@ This research provides a validated roadmap for scalable digital transformation a
 
 ### Project Documentation
 
-The full Executive Summary, including research phases and industry involvement guidelines, is available for review.
+The executive summary of the proposal, with the research phases and ways for industry to take part, is available for review.
 
 <a class="email-link" href="/portfolio/Professional_Doctorate_Final_Executive_Summary.pdf" target="_blank" rel="noreferrer">
   View Executive Summary (PDF)

@@ -48,6 +48,12 @@ const StyledTabList = styled.div`
     margin-left: -50px;
     margin-bottom: 30px;
   }
+
+  @media (max-width: 480px) {
+    width: calc(100% + 50px);
+    padding-left: 25px;
+    margin-left: -25px;
+  }
 `;
 
 const StyledTabButton = styled.button`
@@ -72,8 +78,9 @@ const StyledTabButton = styled.button`
   @media (max-width: 600px) {
     ${({ theme }) => theme.mixins.flexCenter};
     min-width: 120px;
-    height: var(--tab-height); /* Keep original height on mobile horizontal scroll */
-    padding: 0 15px;
+    height: auto; /* Grow with long company names so no line is cut off */
+    min-height: var(--tab-height);
+    padding: 8px 10px;
     border-left: 0;
     border-bottom: 2px solid var(--lightest-navy);
     text-align: center;
@@ -108,6 +115,10 @@ const StyledHighlight = styled.div`
     height: 2px;
     margin-left: 50px;
     transform: translateX(calc(${({ activeTabId }) => activeTabId} * var(--tab-width)));
+  }
+
+  @media (max-width: 480px) {
+    margin-left: 25px;
   }
 `;
 

@@ -1,9 +1,8 @@
 import React from 'react';
 import { graphql, Link } from 'gatsby';
 import PropTypes from 'prop-types';
-import { Helmet } from 'react-helmet';
 import styled from 'styled-components';
-import { Layout } from '@components';
+import { Head, Layout } from '@components';
 
 const StyledPostContainer = styled.main`
   max-width: 1000px;
@@ -101,12 +100,12 @@ const PostTemplate = ({ data, location }) => {
   }
 
   const { frontmatter, html } = data.markdownRemark;
-  const { title, date } = frontmatter;
+  const { title, date, description } = frontmatter;
   const formattedDate = formatDate(date);
 
   return (
     <Layout location={location}>
-      <Helmet title={`${title} | Portfolio`} />
+      <Head title={title} description={description} />
       <StyledPostContainer>
         <div className="breadcrumb">
           <span className="arrow">&larr;</span>

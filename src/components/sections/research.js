@@ -86,8 +86,8 @@ const Research = () => {
       <p className="research-overline">MICROMECHANICS OF FIBROUS MATERIALS</p>
       <p className="research-intro">
         My PhD research at TU Darmstadt, within CRC 1767 PAPER, investigates how the microscopic
-        architecture and mechanics of cellulose-fiber networks determine the macroscopic behaviour
-        of next-generation paper materials.
+        architecture and mechanics of cellulose-fiber networks determine the macroscopic behavior of
+        next-generation paper materials.
       </p>
 
       <div className="research-grid">
@@ -102,7 +102,7 @@ const Research = () => {
           <h3>Physics-based simulation</h3>
           <p>
             Nonlinear finite-element models capture finite deformation, inelasticity, damage,
-            fracture, and humidity-dependent behaviour in fibrous networks.
+            fracture, and humidity-dependent behavior in fibrous networks.
           </p>
         </article>
         <article className="research-item">
